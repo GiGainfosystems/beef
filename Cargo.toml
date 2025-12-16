@@ -10,6 +10,7 @@ license = "MIT OR Apache-2.0"
 readme = "./README.md"
 keywords = ["cow", "borrow", "str", "slice"]
 categories = ["no-std", "memory-management"]
+include = ["Cargo.toml", "LICENSE-MIT", "LICENSE-APACHE", "README.md", "src/**/*.rs"]
 
 [dependencies]
 serde = { version = "1.0.105", default-features = false, features = ["alloc"], optional = true }
